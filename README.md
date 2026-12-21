@@ -1,12 +1,10 @@
-# Product leader for data, energy, and cloud platforms
+# AI products for systems that can't go down
 
-I lead products where the data is sensitive, the legacy systems are everywhere, and customers can't afford downtime. Applied AI has been part of my product work for a long time, and today I build AI tools hands-on with Claude Code, in public.
+I'm Taresa, a product manager for data, energy and cloud platforms. I take products from customer discovery to rollout, and I build with Claude Code in public.
 
-## Now building
+## Try what I built
 
-- **BA Toolkit** (in progress): Claude skills for requirements, user stories and status reports, based on BABOK.
-- **Food Rescue Pickup Planner** (in progress): a web app matching restaurant surplus with volunteer drivers.
-- **Food Rescue Dispatch Agent** (in discovery): drafts daily pickup routes for a person to approve.
+**[Save the Noms](https://save-the-noms.vercel.app)**: a food rescue coordination app with three AI features, each with a person in charge. It's a portfolio demo with sample data, not affiliated with any organization shown. [View the code](https://github.com/Taresa/save-the-noms).
 
 ## How I work
 
@@ -14,4 +12,4 @@ I lead products where the data is sensitive, the legacy systems are everywhere, 
 - Weigh the customer, the system, and the constraints together.
 - Build to learn, then show the work.
 
-[taresa.github.io](https://taresa.github.io) · [Learning log](https://github.com/Taresa/learning-log)
+[taresa.github.io](https://taresa.github.io) · [LinkedIn](https://www.linkedin.com/in/taresa)
