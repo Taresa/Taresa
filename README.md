@@ -8,6 +8,8 @@ I'm Taresa, a product manager for data, energy and cloud platforms. I take produ
 
 **[Mountaineers](https://mountaineers.vercel.app)**: a trips, sign-ups and membership app for an outdoor club, with two AI features: plain-language search and a reader for partner event pages. It's a portfolio demo with invented data. [View the code](https://github.com/Taresa/mountaineers).
 
+Both projects use [OneSignal](https://onesignal.com) for alerts.
+
 ## How I work
 
 - Make the hard trade-offs visible.
