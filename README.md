@@ -6,6 +6,8 @@ I'm Taresa, a product manager for data, energy and cloud platforms. I take produ
 
 **[Save the Noms](https://save-the-noms.vercel.app)**: a food rescue coordination app with three AI features, each with a person in charge. It's a portfolio demo with sample data, not affiliated with any organization shown. [View the code](https://github.com/Taresa/save-the-noms).
 
+**[Mountaineers](https://mountaineers.vercel.app)**: a trips, sign-ups and membership app for an outdoor club, with two AI features: plain-language search and a reader for partner event pages. It's a portfolio demo with invented data. [View the code](https://github.com/Taresa/mountaineers).
+
 ## How I work
 
 - Make the hard trade-offs visible.
