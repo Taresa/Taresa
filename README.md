@@ -4,11 +4,24 @@ I'm Taresa, a product manager for data, energy and cloud platforms. I take produ
 
 ## Try what I built
 
-**[Save the Noms](https://save-the-noms.vercel.app)**: a food rescue coordination app with three AI features, each with a person in charge. It's a portfolio demo with sample data, not affiliated with any organization shown. [View the code](https://github.com/Taresa/save-the-noms).
+**[Save the Noms](https://save-the-noms.vercel.app)**: a food rescue coordination app that takes surplus food from donor to dispatcher, driver and food provider.
 
-**[Mountaineers](https://mountaineers.vercel.app)**: a trips, sign-ups and membership app for an outdoor club, with two AI features: plain-language search and a reader for partner event pages. I replaced a model that cost about 35 times more, using an answer key and repeated runs. It's a portfolio demo with invented data. [View the code](https://github.com/Taresa/mountaineers).
+- Three AI features, each with a person in charge: reading donation messages, suggesting destinations and drafting messages.
+- Volunteer sign-up, shifts, attendance and hours.
+- Phone alerts through [OneSignal](https://onesignal.com) when a provider is asked to take a load, plus "help needed" alerts so drivers can offer to take one.
+- Delivery reports and metrics you can export.
+- Evals that drove the model choice: I kept the stronger model as the default although the cheaper one costs about 40 times less, because it still miscounted combined quantities.
 
-Both projects use [OneSignal](https://onesignal.com) for alerts.
+It's a portfolio demo with invented data, not affiliated with any organization shown. [View the code](https://github.com/Taresa/save-the-noms).
+
+**[Spokane Mountaineers](https://spokane-mountaineers.vercel.app)**: a member site for trips, sign-ups and membership, built in collaboration.
+
+- Members filter events or describe an outing in their own words, join waitlists and bring a guest who signs their own waiver.
+- Trip leaders run rosters, group leaders approve events and officers review membership applications.
+- Calendar views, activity groups, chat, picture sharing and notifications.
+- Three AI features: plain-language search, help answers that cite their articles and a reader for partner event pages. AI assists and suggests; people decide.
+
+It's a test version with sample data, not yet the club's official site.
 
 ## How I work
 
