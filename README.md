@@ -22,7 +22,7 @@ It's a portfolio demo with invented data, not affiliated with any organization s
 - Three AI features: plain-language search, help answers that cite their articles and a reader for partner event pages. AI assists and suggests; people decide.
 - Evals before choosing a model: I ran a much cheaper one five times per input against an answer key. A full pass cost about 1 cent against 37, which made it a reasonable bet for search and partner imports.
 
-It's a portfolio demo with invented people and events. I'm now working with a local nonprofit on its website as a separate project.
+It's a portfolio demo with invented people and events. I'm now working with a local nonprofit on its website as a separate project. [View the code](https://github.com/Taresa/mountaineers).
 
 ## How I work
 
