@@ -14,14 +14,15 @@ I'm Taresa, a product manager for data, energy and cloud platforms. I take produ
 
 It's a portfolio demo with invented data, not affiliated with any organization shown. [View the code](https://github.com/Taresa/save-the-noms).
 
-**[Spokane Mountaineers](https://spokane-mountaineers.vercel.app)**: a member site for trips, sign-ups and membership, built in collaboration.
+**[Trailhead Club](https://mountaineers.vercel.app)**: a trips, sign-ups and membership app for an invented outdoor club.
 
 - Members filter events or describe an outing in their own words, join waitlists and bring a guest who signs their own waiver.
 - Trip leaders run rosters, group leaders approve events and officers review membership applications.
 - Calendar views, activity groups, chat, picture sharing and notifications.
 - Three AI features: plain-language search, help answers that cite their articles and a reader for partner event pages. AI assists and suggests; people decide.
+- Evals before choosing a model: I ran a much cheaper one five times per input against an answer key. A full pass cost about 1 cent against 37, which made it a reasonable bet for search and partner imports.
 
-It's a test version with sample data, not yet the club's official site.
+It's a portfolio demo with invented people and events. I'm now working with a local nonprofit on its website as a separate project.
 
 ## How I work
 
