@@ -1,6 +1,6 @@
-# AI products for systems that can't go down
+# AI product manager for data, energy and cloud platforms
 
-I'm Taresa, a product manager for data, energy and cloud platforms. I take products from customer discovery to rollout, and I build with Claude Code in public.
+I'm Taresa. I take products from customer discovery to rollout, and I publish the code for what I build with Claude Code.
 
 ## Try what I built
 
