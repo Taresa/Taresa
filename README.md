@@ -2,11 +2,11 @@
 
 I'm Taresa. I take products from customer discovery to rollout, and I publish the code for what I build with Claude Code.
 
-## Try what I built
+## Projects
 
 **[Save the Noms](https://save-the-noms.vercel.app)**: a food rescue coordination app that takes surplus food from donor to dispatcher, driver and food provider.
 
-- Three AI features, each with a person in charge: reading donation messages, suggesting destinations and drafting messages.
+- Three AI features: reading donation messages, suggesting destinations and drafting messages. A person checks what each one produces before it's used.
 - Volunteer sign-up, shifts, attendance and hours.
 - Phone alerts through [OneSignal](https://onesignal.com) when a provider is asked to take a load, plus "help needed" alerts so drivers can offer to take one.
 - Delivery reports and metrics you can export.
@@ -20,14 +20,12 @@ It's a portfolio demo with invented data, not affiliated with any organization s
 - Trip leaders run rosters, group leaders approve events and officers review membership applications.
 - Calendar views, activity groups, chat, picture sharing and notifications.
 - Three AI features: plain-language search, help answers that cite their articles and a reader for partner event pages. AI assists and suggests; people decide.
-- Evals before choosing a model: I ran a much cheaper one five times per input against an answer key. A full pass cost about 1 cent against 37, which made it a reasonable bet for search and partner imports.
+- Model choice: I directed a test of a much cheaper model, five runs per input against an answer key. A full pass cost about 1 cent, against 37 cents. I chose it for search and partner imports: search passed 37 of 40 runs, and imports matched 114 of 115 dates and times.
 
 It's a portfolio demo with invented people and events. I'm now working with a local nonprofit on its website as a separate project. [View the code](https://github.com/Taresa/mountaineers).
 
 ## How I work
 
-- Make the hard trade-offs visible.
-- Weigh the customer, the system, and the constraints together.
-- Build to learn, then show the work.
+I explain the trade-offs and the reason for each decision to the teams building the product.
 
 [taresa.github.io](https://taresa.github.io) · [LinkedIn](https://www.linkedin.com/in/taresa)
